@@ -3,7 +3,7 @@
 #import seaborn as sns
 #import matplotlib.pyplot as plt
 
-#fraud_data = pd.read_csv("C:/Users/Ritu Mishra/Downloads/creditcard.csv.zip")
+#fraud_data = pd.read_csv("C:/Users/Shruti/Downloads/creditcard.csv.zip")
 #print(fraud_data)
 
 # view raw data
